@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>温馨小家餐厅</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Noto Sans SC"', '"Nunito"', 'sans-serif'],
+            },
+            colors: {
+              warm: {
+                50: '#FFFBF5',  // Warm white
+                100: '#FFF2E0', // Very light orange
+                200: '#FFE0B2', // Light orange
+                300: '#FFCC80', // Soft orange
+                400: '#FFA726', // Primary Orange
+                500: '#FF9800', // Darker Orange
+                600: '#FB8C00', // Deep Orange
+                700: '#E65100', // Burnt Orange
+                800: '#8D6E63', // Wood tone
+                900: '#5D4037', // Dark Wood
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #FFFBF5;
+        color: #5D4037;
+      }
+      /* Custom Scrollbar for warmth */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #FFFBF5; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #FFCC80; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #FFA726; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+
+import { Dish, DishCategory } from './types';
+
+// A curated list representing the dishes.
+export const MENU_ITEMS: Dish[] = [
+  // --- 中式 - 素食/蛋/豆 (Chinese Veg/Egg/Tofu) ---
+  { id: 'c1', name: '番茄炒蛋', enName: 'Tomato Scrambled Eggs', category: DishCategory.ChineseVeg, description: '经典国民菜，酸甜可口' },
+  { id: 'c3', name: '青椒土豆丝', enName: 'Shredded Potato with Green Pepper', category: DishCategory.ChineseVeg, description: '爽脆开胃，家常必备', spicyLevel: 1 },
+  { id: 'c6', name: '麻婆豆腐', enName: 'Mapo Tofu', category: DishCategory.ChineseVeg, description: '麻辣鲜香，超级下饭', spicyLevel: 3 },
+  { id: 'c7', name: '蒜蓉西兰花', enName: 'Garlic Broccoli', category: DishCategory.ChineseVeg, description: '清淡健康，保留原味' },
+  { id: 'c12', name: '地三鲜', enName: 'Di San Xian Eggplant Potato Pepper', category: DishCategory.ChineseVeg, description: '茄子土豆青椒的完美结合' },
+  { id: 'c13', name: '干煸四季豆', enName: 'Dry Fried String Beans', category: DishCategory.ChineseVeg, description: '干香味美，佐酒佳肴', spicyLevel: 1 },
+  { id: 'c14', name: '蚝油生菜', enName: 'Lettuce with Oyster Sauce', category: DishCategory.ChineseVeg, description: '简单爽口，解腻神器' },
+  { id: 'c15', name: '手撕包菜', enName: 'Hand Torn Cabbage', category: DishCategory.ChineseVeg, description: '脆嫩爽口，镬气十足', spicyLevel: 1 },
+  { id: 'c21', name: '鱼香茄子', enName: 'Yu Xiang Eggplant', category: DishCategory.ChineseVeg, description: '软糯入味，超级下饭', spicyLevel: 1 },
+  { id: 'c24', name: '干锅花菜', enName: 'Griddle Cauliflower', category: DishCategory.ChineseVeg, description: '香脆可口，微辣开胃', spicyLevel: 1 },
+  { id: 'c28', name: '西芹百合', enName: 'Celery with Lily Bulb', category: DishCategory.ChineseVeg, description: '清淡爽口，养生佳品' },
+  { id: 'c29', name: '香菇油菜', enName: 'Shiitake Mushrooms with Bok Choy', category: DishCategory.ChineseVeg, description: '菌香浓郁，绿色健康' },
+  { id: 'c36', name: '尖椒干豆腐', enName: 'Stir-fried Dried Tofu with Hot Pepper', category: DishCategory.ChineseVeg, description: '豆香浓郁，微辣爽口', spicyLevel: 1 },
+  { id: 'c39', name: '凉拌黄瓜', enName: 'Cucumber Salad with Garlic', category: DishCategory.ChineseVeg, description: '清爽解腻，夏天必备', spicyLevel: 1 },
+  { id: 'c40', name: '皮蛋豆腐', enName: 'Preserved Egg and Tofu', category: DishCategory.ChineseVeg, description: '口感丰富，清凉爽口' },
+  { id: 'c49', name: '椒盐蘑菇', enName: 'Salt and Pepper Mushrooms', category: DishCategory.ChineseVeg, description: '外酥里嫩，比肉还香' },
+  { id: 'c50', name: '拔丝地瓜', enName: 'Candied Sweet Potato', category: DishCategory.ChineseVeg, description: '丝丝甜蜜，外脆里软' },
+  { id: 'c51', name: '蛋黄焗南瓜', enName: 'Fried Pumpkin with Salted Egg Yolk', category: DishCategory.ChineseVeg, description: '咸甜交织，沙沙的口感' },
+  { id: 'c52', name: '上汤娃娃菜', enName: 'Baby Cabbage in Broth', category: DishCategory.ChineseVeg, description: '汤鲜味美，清淡滋补' },
+  { id: 'c53', name: '醋溜白菜', enName: 'Vinegar Glazed Cabbage', category: DishCategory.ChineseVeg, description: '酸爽开胃，简单美味', spicyLevel: 1 },
+  { id: 'c55', name: '虎皮青椒', enName: 'Pan-seared Green Chili Pepper', category: DishCategory.ChineseVeg, description: '绵软入味，辣得过瘾', spicyLevel: 2 },
+  { id: 'c57', name: '洋葱炒鸡蛋', enName: 'Onion Scrambled Eggs', category: DishCategory.ChineseVeg, description: '简单快手，营养均衡' },
+  { id: 'c58', name: '丝瓜炒蛋', enName: 'Luffa Scrambled Eggs', category: DishCategory.ChineseVeg, description: '清甜滑嫩，清热解暑' },
+  { id: 'c59', name: '苦瓜炒蛋', enName: 'Bitter Melon Scrambled Eggs', category: DishCategory.ChineseVeg, description: '清热去火，苦中带甜' },
+
+  // --- 中式 - 水产/海鲜 (Chinese Seafood) ---
+  { id: 'c10', name: '清蒸鲈鱼', enName: 'Steamed Sea Bass', category: DishCategory.ChineseSeafood, description: '鲜嫩多汁，原汁原味' },
+  { id: 'c16', name: '酸菜鱼', enName: 'Sichuan Fish with Pickled Mustard Greens', category: DishCategory.ChineseSeafood, description: '酸辣爽口，鱼肉滑嫩', spicyLevel: 2 },
+  { id: 'c23', name: '蒜蓉粉丝蒸扇贝', enName: 'Steamed Scallops with Garlic and Vermicelli', category: DishCategory.ChineseSeafood, description: '鲜美多汁，粉丝入味' },
+  { id: 'c26', name: '油焖大虾', enName: 'Braised Prawns', category: DishCategory.ChineseSeafood, description: '色泽油亮，鲜香味美' },
+  { id: 'c27', name: '清炒虾仁', enName: 'Stir-fried Shrimp', category: DishCategory.ChineseSeafood, description: '晶莹剔透，口感Q弹' },
+  { id: 'c32', name: '剁椒鱼头', enName: 'Steamed Fish Head with Chopped Chili', category: DishCategory.ChineseSeafood, description: '鲜辣适口，肉质细嫩', spicyLevel: 3 },
+  { id: 'c60', name: '蛤蜊蒸蛋', enName: 'Steamed Egg with Clams', category: DishCategory.ChineseSeafood, description: '鲜上加鲜，嫩滑无比' },
+  { id: 'c61', name: '虾仁滑蛋', enName: 'Scrambled Eggs with Shrimp', category: DishCategory.ChineseSeafood, description: '鸡蛋嫩滑，虾仁Q弹' },
+
+  // --- 中式 - 荤菜 (Chinese Meat) ---
+  { id: 'c2', name: '红烧肉', enName: 'Braised Pork Belly', category: DishCategory.ChineseMeat, description: '肥而不腻，入口即化' },
+  { id: 'c4', name: '鱼香肉丝', enName: 'Yu Xiang Shredded Pork', category: DishCategory.ChineseMeat, description: '咸甜酸辣，下饭神器', spicyLevel: 2 },
+  { id: 'c5', name: '可乐鸡翅', enName: 'Cola Chicken Wings', category: DishCategory.ChineseMeat, description: '甜咸适中，小朋友最爱' },
+  { id: 'c8', name: '糖醋排骨', enName: 'Sweet and Sour Pork Ribs', category: DishCategory.ChineseMeat, description: '酸甜酥嫩，色泽红亮' },
+  { id: 'c9', name: '宫保鸡丁', enName: 'Kung Pao Chicken', category: DishCategory.ChineseMeat, description: '花生酥脆，鸡肉嫩滑', spicyLevel: 2 },
+  { id: 'c11', name: '回锅肉', enName: 'Twice Cooked Pork', category: DishCategory.ChineseMeat, description: '川菜之首，肥而不腻', spicyLevel: 2 },
+  { id: 'c17', name: '水煮牛肉', enName: 'Boiled Beef in Chili Oil', category: DishCategory.ChineseMeat, description: '麻辣味厚，肉质鲜嫩', spicyLevel: 3 },
+  { id: 'c18', name: '辣子鸡', enName: 'Spicy Chicken Crisp', category: DishCategory.ChineseMeat, description: '色泽红润，麻辣酥香', spicyLevel: 3 },
+  { id: 'c19', name: '锅包肉', enName: 'Double Cooked Pork Slices', category: DishCategory.ChineseMeat, description: '酸甜酥脆，东北名菜' },
+  { id: 'c20', name: '京酱肉丝', enName: 'Sauteed Shredded Pork in Sweet Bean Sauce', category: DishCategory.ChineseMeat, description: '酱香浓郁，搭配豆皮' },
+  { id: 'c22', name: '葱爆羊肉', enName: 'Scallion Lamb', category: DishCategory.ChineseMeat, description: '葱香浓郁，羊肉鲜嫩' },
+  { id: 'c25', name: '菠萝咕咾肉', enName: 'Pineapple Sweet and Sour Pork', category: DishCategory.ChineseMeat, description: '酸甜开胃，果香四溢' },
+  { id: 'c30', name: '红烧猪蹄', enName: 'Braised Pork Trotters', category: DishCategory.ChineseMeat, description: '美容养颜，软糯Q弹' },
+  { id: 'c31', name: '啤酒鸭', enName: 'Beer Duck', category: DishCategory.ChineseMeat, description: '鸭肉入味，麦香浓郁' },
+  { id: 'c33', name: '蚂蚁上树', enName: 'Vermicelli with Spicy Minced Pork', category: DishCategory.ChineseMeat, description: '粉丝吸满肉汁，香辣下饭', spicyLevel: 2 },
+  { id: 'c34', name: '蒜苔炒肉', enName: 'Stir-fried Garlic Moss with Pork', category: DishCategory.ChineseMeat, description: '口感爽脆，家常味道' },
+  { id: 'c35', name: '木须肉', enName: 'Moo Shu Pork', category: DishCategory.ChineseMeat, description: '营养丰富，老少皆宜' },
+  { id: 'c37', name: '芹菜炒肉', enName: 'Stir-fried Celery with Pork', category: DishCategory.ChineseMeat, description: '清脆爽口，降压降脂' },
+  { id: 'c38', name: '腐竹烧肉', enName: 'Braised Pork with Yuba', category: DishCategory.ChineseMeat, description: '腐竹吸满汤汁，美味无穷' },
+  { id: 'c41', name: '口水鸡', enName: 'Steamed Chicken with Chili Sauce', category: DishCategory.ChineseMeat, description: '集麻辣鲜香嫩爽于一身', spicyLevel: 3 },
+  { id: 'c42', name: '夫妻肺片', enName: 'Sliced Beef and Ox Tongue in Chili Sauce', category: DishCategory.ChineseMeat, description: '麻辣浓香，口感独特', spicyLevel: 3 },
+  { id: 'c43', name: '粉蒸肉', enName: 'Steamed Pork with Rice Flour', category: DishCategory.ChineseMeat, description: '米粉软糯，肉香四溢' },
+  { id: 'c44', name: '梅菜扣肉', enName: 'Steamed Pork Belly with Preserved Mustard Greens', category: DishCategory.ChineseMeat, description: '肥而不腻，咸甜适口' },
+  { id: 'c45', name: '珍珠丸子', enName: 'Pearl Meatballs', category: DishCategory.ChineseMeat, description: '糯米裹肉，可爱美味' },
+  { id: 'c46', name: '四喜丸子', enName: 'Four Joy Meatballs', category: DishCategory.ChineseMeat, description: '寓意吉祥，口感醇厚' },
+  { id: 'c47', name: '爆炒腰花', enName: 'Stir-fried Pork Kidney', category: DishCategory.ChineseMeat, description: '鲜嫩脆爽，无腥味', spicyLevel: 1 },
+  { id: 'c48', name: '孜然羊肉', enName: 'Cumin Lamb', category: DishCategory.ChineseMeat, description: '孜然飘香，风味独特', spicyLevel: 1 },
+  { id: 'c54', name: '榄菜肉末四季豆', enName: 'Green Beans with Olive Vegetable and Minced Pork', category: DishCategory.ChineseMeat, description: '咸鲜下饭，独特风味' },
+  { id: 'c56', name: '蒜泥白肉', enName: 'Sliced Boiled Pork with Garlic Sauce', category: DishCategory.ChineseMeat, description: '蒜香浓郁，肥瘦相间', spicyLevel: 1 },
+  { id: 'c62', name: '香干炒肉', enName: 'Stir-fried Smoked Tofu with Pork', category: DishCategory.ChineseMeat, description: '豆香肉香，家常美味' },
+  { id: 'c63', name: '农家小炒肉', enName: 'Farmhouse Stir-fried Pork', category: DishCategory.ChineseMeat, description: '香辣过瘾，米饭杀手', spicyLevel: 2 },
+  { id: 'c64', name: '酱爆鸡丁', enName: 'Stir-fried Diced Chicken with Soybean Paste', category: DishCategory.ChineseMeat, description: '酱香浓郁，鸡肉滑嫩' },
+  { id: 'c65', name: '糖醋里脊', enName: 'Sweet and Sour Pork Tenderloin', category: DishCategory.ChineseMeat, description: '酸甜酥脆，经典美味' },
+
+  // --- 西式佳肴 (Western - Original & 20 New) ---
+  { id: 'w1', name: '香煎眼肉牛排', enName: 'Pan-seared Ribeye Steak', category: DishCategory.Western, description: '外焦里嫩，黑胡椒风味' },
+  { id: 'w2', name: '经典番茄肉酱面', enName: 'Spaghetti Bolognese', category: DishCategory.Western, description: '浓郁番茄酱汁包裹意面' },
+  { id: 'w3', name: '奶油蘑菇汤', enName: 'Cream of Mushroom Soup', category: DishCategory.Western, description: '奶香浓郁，口感顺滑' },
+  { id: 'w4', name: '凯撒沙拉', enName: 'Caesar Salad', category: DishCategory.Western, description: '新鲜罗马生菜配面包丁' },
+  { id: 'w5', name: '迷迭香烤羊排', enName: 'Rosemary Roasted Lamb Chops', category: DishCategory.Western, description: '香气四溢，鲜嫩多汁' },
+  { id: 'w6', name: '芝士焗龙虾', enName: 'Cheese Baked Lobster', category: DishCategory.Western, description: '豪华享受，芝士拉丝' },
+  { id: 'w7', name: '西班牙海鲜饭', enName: 'Spanish Seafood Paella', category: DishCategory.Western, description: '藏红花香，海鲜丰富' },
+  { id: 'w8', name: '美式烤猪肋排', enName: 'American BBQ Pork Ribs', category: DishCategory.Western, description: 'BBQ酱汁，脱骨软烂' },
+  // New Western
+  { id: 'w9', name: '惠灵顿牛排', enName: 'Beef Wellington', category: DishCategory.Western, description: '酥皮包裹，节日大餐' },
+  { id: 'w10', name: '炸鱼薯条', enName: 'Fish and Chips', category: DishCategory.Western, description: '英式经典，酥脆鲜嫩' },
+  { id: 'w11', name: '牧羊人派', enName: 'Shepherd\'s Pie', category: DishCategory.Western, description: '土豆泥盖肉酱，温暖满足' },
+  { id: 'w12', name: '班尼迪克蛋', enName: 'Eggs Benedict', category: DishCategory.Western, description: '流心水波蛋，荷兰酱' },
+  { id: 'w13', name: '法式吐司', enName: 'French Toast', category: DishCategory.Western, description: '蛋奶浸泡，香甜松软' },
+  { id: 'w14', name: '总汇三明治', enName: 'Club Sandwich', category: DishCategory.Western, description: '层层丰富，营养均衡' },
+  { id: 'w15', name: '新英格兰蛤蜊浓汤', enName: 'New England Clam Chowder', category: DishCategory.Western, description: '浓稠奶香，海鲜风味' },
+  { id: 'w16', name: '帕尔马干酪鸡排', enName: 'Chicken Parmesan', category: DishCategory.Western, description: '芝士番茄酱，意式风情' },
+  { id: 'w17', name: '普罗旺斯炖菜', enName: 'Ratatouille', category: DishCategory.Western, description: '多彩蔬菜，法式家常' },
+  { id: 'w18', name: '红酒炖牛肉', enName: 'Beef Bourguignon', category: DishCategory.Western, description: '慢炖入味，酒香醇厚' },
+  { id: 'w19', name: '油封鸭腿', enName: 'Duck Confit', category: DishCategory.Western, description: '皮脆肉酥，极致享受' },
+  { id: 'w20', name: '意大利烩饭', enName: 'Mushroom Risotto', category: DishCategory.Western, description: '奶油质地，菌菇飘香' },
+  { id: 'w21', name: '千层面', enName: 'Lasagna', category: DishCategory.Western, description: '面皮肉酱芝士层层叠加' },
+  { id: 'w22', name: '培根蛋酱面', enName: 'Carbonara', category: DishCategory.Western, description: '无奶油版，蛋黄芝士浓香' },
+  { id: 'w23', name: '玛格丽特披萨', enName: 'Margherita Pizza', category: DishCategory.Western, description: '罗勒番茄芝士，经典三色' },
+  { id: 'w24', name: '墨西哥牛肉塔可', enName: 'Beef Tacos', category: DishCategory.Western, description: '玉米饼夹肉，香辣爽口' },
+  { id: 'w25', name: '华尔道夫沙拉', enName: 'Waldorf Salad', category: DishCategory.Western, description: '苹果核桃芹菜，清爽口感' },
+  { id: 'w26', name: '烤春鸡', enName: 'Roast Spring Chicken', category: DishCategory.Western, description: '皮脆肉嫩，香草腌制' },
+  { id: 'w27', name: '意式奶冻', enName: 'Panna Cotta', category: DishCategory.Western, description: '丝滑甜点，奶香浓郁' },
+  { id: 'w28', name: '提拉米苏', enName: 'Tiramisu', category: DishCategory.Western, description: '咖啡酒香，手指饼干' },
+
+  // --- 简易米其林 (Simple Michelin Style) ---
+  { id: 'm1', name: '松露土豆泥', enName: 'Truffle Mashed Potatoes', category: DishCategory.Michelin, description: '丝滑口感，搭配黑松露油' },
+  { id: 'm2', name: '低温慢煮三文鱼', enName: 'Sous-vide Salmon', category: DishCategory.Michelin, description: '保留极致鲜嫩口感' },
+  { id: 'm3', name: '法式煎鹅肝', enName: 'Pan-seared Foie Gras', category: DishCategory.Michelin, description: '入口即化，搭配红酒梨' },
+  { id: 'm4', name: '扇贝配青豆泥', enName: 'Scallops with Pea Puree', category: DishCategory.Michelin, description: '色彩清新，鲜甜弹牙' },
+  { id: 'm5', name: '红酒炖牛尾', enName: 'Red Wine Braised Oxtail', category: DishCategory.Michelin, description: '醇厚浓郁，胶质满满' },
+
+  // --- 汤羹 (Soup - Original & 20 New) ---
+  { id: 's1', name: '玉米排骨汤', enName: 'Corn and Pork Rib Soup', category: DishCategory.Soup, description: '清甜滋润，营养丰富' },
+  { id: 's2', name: '罗宋汤', enName: 'Borscht Soup', category: DishCategory.Soup, description: '酸甜开胃，蔬菜多多' },
+  { id: 's3', name: '鲫鱼豆腐汤', enName: 'Crucian Carp and Tofu Soup', category: DishCategory.Soup, description: '汤白如奶，鲜美无比' },
+  { id: 's4', name: '银耳莲子羹', enName: 'Tremella and Lotus Seed Soup', category: DishCategory.Soup, description: '胶原蛋白，美容养颜' },
+  // New Soups
+  { id: 's5', name: '西红柿蛋花汤', enName: 'Tomato Egg Drop Soup', category: DishCategory.Soup, description: '简单家常，酸爽开胃' },
+  { id: 's6', name: '酸辣汤', enName: 'Hot and Sour Soup', category: DishCategory.Soup, description: '酸辣浓稠，暖胃驱寒', spicyLevel: 1 },
+  { id: 's7', name: '冬瓜排骨汤', enName: 'Winter Melon and Pork Rib Soup', category: DishCategory.Soup, description: '清热去火，利尿消肿' },
+  { id: 's8', name: '老鸭萝卜汤', enName: 'Duck Soup with Radish', category: DishCategory.Soup, description: '滋阴补肺，汤鲜味美' },
+  { id: 's9', name: '香菇炖鸡汤', enName: 'Chicken Mushroom Soup', category: DishCategory.Soup, description: '菌香四溢，滋补养生' },
+  { id: 's10', name: '日式味噌汤', enName: 'Miso Soup', category: DishCategory.Soup, description: '豆香浓郁，暖心暖胃' },
+  { id: 's11', name: '韩式辣豆腐汤', enName: 'Kimchi Tofu Stew', category: DishCategory.Soup, description: '香辣过瘾，下饭神器', spicyLevel: 2 },
+  { id: 's12', name: '南瓜浓汤', enName: 'Pumpkin Soup', category: DishCategory.Soup, description: '金黄诱人，奶香浓郁' },
+  { id: 's13', name: '法式洋葱汤', enName: 'French Onion Soup', category: DishCategory.Soup, description: '焦糖洋葱，芝士面包盖' },
+  { id: 's14', name: '意式蔬菜汤', enName: 'Minestrone', category: DishCategory.Soup, description: '杂蔬荟萃，营养均衡' },
+  { id: 's15', name: '冬阴功汤', enName: 'Tom Yum Goong', category: DishCategory.Soup, description: '酸辣椰香，泰式风情', spicyLevel: 2 },
+  { id: 's16', name: '肉骨茶', enName: 'Bak Kut Teh', category: DishCategory.Soup, description: '药材香气，排骨软烂' },
+  { id: 's17', name: '紫菜蛋花汤', enName: 'Seaweed Egg Soup', category: DishCategory.Soup, description: '几分钟搞定，鲜美方便' },
+  { id: 's18', name: '鱼头豆腐汤', enName: 'Fish Head Tofu Soup', category: DishCategory.Soup, description: '汤色奶白，高钙高蛋白' },
+  { id: 's19', name: '猪肚鸡汤', enName: 'Pig Maw Chicken Soup', category: DishCategory.Soup, description: '胡椒暖胃，汤浓味鲜' },
+  { id: 's20', name: '莲藕排骨汤', enName: 'Lotus Root and Rib Soup', category: DishCategory.Soup, description: '莲藕粉糯，汤汁甘甜' },
+  { id: 's21', name: '滋补羊肉汤', enName: 'Mutton Soup', category: DishCategory.Soup, description: '温补驱寒，肉烂汤鲜' },
+  { id: 's22', name: '西湖牛肉羹', enName: 'Minced Beef Soup', category: DishCategory.Soup, description: '顺滑粘稠，清淡鲜美' },
+  { id: 's23', name: '花胶鸡汤', enName: 'Fish Maw Chicken Soup', category: DishCategory.Soup, description: '满满胶原，奢华享受' },
+  { id: 's24', name: '竹笋老鸭汤', enName: 'Bamboo Shoot Duck Soup', category: DishCategory.Soup, description: '笋脆鸭嫩，清爽不腻' },
+
+  // --- 主食 (Staple) ---
+  { id: 'st1', name: '扬州炒饭', enName: 'Yangzhou Fried Rice', category: DishCategory.Staple, description: '粒粒分明，配料丰富' },
+  { id: 'st2', name: '葱油拌面', enName: 'Scallion Oil Noodles', category: DishCategory.Staple, description: '葱香浓郁，简单美味' },
+  { id: 'st3', name: '手工水饺', enName: 'Handmade Dumplings', category: DishCategory.Staple, description: '皮薄馅大，家的味道' },
+  { id: 'st4', name: '黄金馒头片', enName: 'Fried Steamed Bun Slices', category: DishCategory.Staple, description: '酥脆可口，奶香浓郁' },
+];
+
+export const STORAGE_KEYS = {
+  ORDERS: 'warm_home_orders',
+};
+
+export const getDishImageUrl = (dish: Dish, width: number, height: number) => {
+  // Using Bing Thumbnails for "Real Network Images"
+  const query = encodeURIComponent(`${dish.name} 美食`); 
+  return `https://tse2.mm.bing.net/th?q=${query}&w=${width}&h=${height}&c=7&rs=1`;
+};
